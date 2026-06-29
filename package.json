@@ -1,0 +1,18 @@
+{
+  "name": "newtaipei-noise-control-system-v32-field-photo-module",
+  "version": "32.0.0",
+  "description": "NTPC noise vehicle management hub with field photo upload, storage, gallery, LINE photo lookup, Google Sheet sync, reports, and consistency checks.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "xlsx": "^0.18.5"
+  }
+}
